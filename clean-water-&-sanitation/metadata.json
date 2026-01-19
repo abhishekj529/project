@@ -1,0 +1,9 @@
+
+{
+  "name": "AquaPulse: Clean Water & Sanitation Hub",
+  "description": "A comprehensive real-time dashboard for monitoring water quality, reporting sanitation issues via AI, and exploring global clean water initiatives using Gemini-powered intelligence and search grounding.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
